@@ -1,0 +1,4 @@
+Resume,Similarity Score,Skill Score,Final Score,Rank,Status
+resume1.txt,0.43,4,0.8300000000000001,1,Shortlisted
+resume3.txt,0.22,2,0.42000000000000004,2,Shortlisted
+resume2.txt,0.17,0,0.17,3,Rejected

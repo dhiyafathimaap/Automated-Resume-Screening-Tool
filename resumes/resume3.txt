@@ -1,0 +1,5 @@
+Ali Khan
+Data Analyst
+Skills: Python, Excel, SQL, Data Visualization
+Experience: 1 year internship
+Education: B.Sc Data Science
